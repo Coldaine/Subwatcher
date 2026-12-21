@@ -24,16 +24,16 @@
     "sync:data": "curl -fsSL https://vibeplan.cc/data/latest.json -o public/data/latest.json && cp public/data/latest.json data/latest.json"
   },
   "dependencies": {
-    "@google/genai": "^3.3.0",
+    "@google/genai": "^3.11.1",
     "dotenv": "^18.0.10",
     "express": "^5.3.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.4"
   },
   "engines": {
     "node": ">=26.13.1"
